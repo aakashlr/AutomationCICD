@@ -13,6 +13,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import junit.framework.Assert;
 
+//Adding this comment to check if the cicd is working as expected
+
 public class ProductCheckout {
 
 	public static void main(String[] args){
